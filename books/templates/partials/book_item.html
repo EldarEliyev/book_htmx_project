@@ -1,0 +1,13 @@
+<div class="book-item" id="book-{{ book.id }}">
+    <div class="book-info">
+        <span class="book-title">{{ book.title }}</span>
+        <span class="book-author">{{ book.author }}</span>
+    </div>
+    <button class="delete-btn"
+            hx-delete="/delete/{{ book.id }}/" 
+            hx-target="#book-{{ book.id }}" 
+            hx-swap="outerHTML"
+            hx-confirm="Bu kitabı silmək istədiyinizə əminsiniz?">
+        Sil
+    </button>
+</div>
